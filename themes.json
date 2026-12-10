@@ -5,7 +5,7 @@
     "name": "AxThemeStore Official Repository",
     "description": "Official theme repository for AxionAOSP Theme Store",
     "maintainer": "AxionAOSP Team",
-    "baseUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2"
+    "baseUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2"
   },
   "components": [
     {
@@ -132,12 +132,12 @@
       "minSdk": 35,
       "category": "qs_waveform",
       "previewImages": [
-        "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/previews/waveforms/axion.webp"
+        "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/previews/waveforms/axion.webp"
       ],
       "overlays": [
         {
           "packageName": "android.theme.customization.qs_waveform.axion",
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/qs_waveform/AxionWaveformOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/qs_waveform/AxionWaveformOverlay.apk",
           "componentId": "qs_waveform",
           "targetPackage": "com.android.systemui",
           "fileSize": 12634
@@ -154,12 +154,12 @@
       "minSdk": 35,
       "category": "qs_waveform",
       "previewImages": [
-        "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/previews/waveforms/pulse.webp"
+        "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/previews/waveforms/pulse.webp"
       ],
       "overlays": [
         {
           "packageName": "android.theme.customization.qs_waveform.pulse",
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/qs_waveform/PulseWaveformOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/qs_waveform/PulseWaveformOverlay.apk",
           "componentId": "qs_waveform",
           "targetPackage": "com.android.systemui",
           "fileSize": 12634
@@ -176,12 +176,12 @@
       "minSdk": 35,
       "category": "qs_waveform",
       "previewImages": [
-        "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/previews/waveforms/heartbeat.webp"
+        "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/previews/waveforms/heartbeat.webp"
       ],
       "overlays": [
         {
           "packageName": "android.theme.customization.qs_waveform.heartbeat",
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/qs_waveform/HeartbeatWaveformOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/qs_waveform/HeartbeatWaveformOverlay.apk",
           "componentId": "qs_waveform",
           "targetPackage": "com.android.systemui",
           "fileSize": 12634
@@ -198,12 +198,12 @@
       "minSdk": 35,
       "category": "qs_waveform",
       "previewImages": [
-        "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/previews/waveforms/ocean.webp"
+        "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/previews/waveforms/ocean.webp"
       ],
       "overlays": [
         {
           "packageName": "android.theme.customization.qs_waveform.ocean",
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/qs_waveform/OceanWaveformOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/qs_waveform/OceanWaveformOverlay.apk",
           "componentId": "qs_waveform",
           "targetPackage": "com.android.systemui",
           "fileSize": 12634
@@ -232,7 +232,7 @@
           "targets": [
             "signal"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/signal/AquariumSignalOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/signal/AquariumSignalOverlay.apk",
           "fileSize": 30001,
           "enabled": true
         }
@@ -260,7 +260,7 @@
           "targets": [
             "signal"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/signal/AuroraSignalOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/signal/AuroraSignalOverlay.apk",
           "fileSize": 35308,
           "enabled": true
         }
@@ -288,7 +288,7 @@
           "targets": [
             "signal"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/signal/BarsSignalOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/signal/BarsSignalOverlay.apk",
           "fileSize": 21809,
           "enabled": true
         }
@@ -316,7 +316,7 @@
           "targets": [
             "signal"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/signal/ButterflySignalOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/signal/ButterflySignalOverlay.apk",
           "fileSize": 21809,
           "enabled": true
         }
@@ -344,12 +344,40 @@
           "targets": [
             "signal"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/signal/CircleSignalOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/signal/CircleSignalOverlay.apk",
           "fileSize": 17713,
           "enabled": true
         }
       ]
     },
+{
+    "id": "circular_signal",
+    "name": "Circular Signal",
+    "description": "Circular signal icons",
+    "author": "Android",
+    "version": "1.0.0",
+    "versionCode": 1,
+    "minSdk": 35,
+    "previewImages": [],
+    "category": "signal_icons",
+    "tags": [
+      "signal",
+      "statusbar"
+    ],
+    "isUnified": false,
+    "overlays": [
+      {
+        "componentId": "signal",
+        "packageName": "com.android.systemui.signalCircular",
+        "targets": [
+          "signal"
+        ],
+        "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/signal/CircularSignalOverlay.apk",
+        "fileSize": 0,
+        "enabled": true
+      }
+    ]
+  },
     {
       "id": "daun_signal",
       "name": "Daun Signal",
@@ -372,7 +400,7 @@
           "targets": [
             "signal"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/signal/DaunSignalOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/signal/DaunSignalOverlay.apk",
           "fileSize": 30001,
           "enabled": true
         }
@@ -400,7 +428,7 @@
           "targets": [
             "signal"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/signal/DecSignalOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/signal/DecSignalOverlay.apk",
           "fileSize": 46385,
           "enabled": true
         }
@@ -428,7 +456,7 @@
           "targets": [
             "signal"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/signal/DeepSignalOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/signal/DeepSignalOverlay.apk",
           "fileSize": 30001,
           "enabled": true
         }
@@ -456,7 +484,7 @@
           "targets": [
             "signal"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/signal/DoraSignalOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/signal/DoraSignalOverlay.apk",
           "fileSize": 42289,
           "enabled": true
         }
@@ -484,7 +512,7 @@
           "targets": [
             "signal"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/signal/EqualSignalOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/signal/EqualSignalOverlay.apk",
           "fileSize": 34097,
           "enabled": true
         }
@@ -512,7 +540,7 @@
           "targets": [
             "signal"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/signal/FaintUISignalOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/signal/FaintUISignalOverlay.apk",
           "fileSize": 39404,
           "enabled": true
         }
@@ -540,7 +568,7 @@
           "targets": [
             "signal"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/signal/FanSignalOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/signal/FanSignalOverlay.apk",
           "fileSize": 25905,
           "enabled": true
         }
@@ -568,7 +596,7 @@
           "targets": [
             "signal"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/signal/ForlornSignalOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/signal/ForlornSignalOverlay.apk",
           "fileSize": 31212,
           "enabled": true
         }
@@ -596,7 +624,7 @@
           "targets": [
             "signal"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/signal/GradiconSignalOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/signal/GradiconSignalOverlay.apk",
           "fileSize": 115666,
           "enabled": true
         }
@@ -624,7 +652,7 @@
           "targets": [
             "signal"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/signal/HuaweiSignalOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/signal/HuaweiSignalOverlay.apk",
           "fileSize": 25905,
           "enabled": true
         }
@@ -652,7 +680,7 @@
           "targets": [
             "signal"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/signal/InsideSignalOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/signal/InsideSignalOverlay.apk",
           "fileSize": 17713,
           "enabled": true
         }
@@ -680,7 +708,7 @@
           "targets": [
             "signal"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/signal/IosSignalOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/signal/IosSignalOverlay.apk",
           "fileSize": 17713,
           "enabled": true
         }
@@ -708,7 +736,7 @@
           "targets": [
             "signal"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/signal/MiniSignalOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/signal/MiniSignalOverlay.apk",
           "fileSize": 17713,
           "enabled": true
         }
@@ -736,7 +764,7 @@
           "targets": [
             "signal"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/signal/NothingDotSignalOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/signal/NothingDotSignalOverlay.apk",
           "fileSize": 103810,
           "enabled": true
         }
@@ -764,7 +792,7 @@
           "targets": [
             "signal"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/signal/OdinSignalOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/signal/OdinSignalOverlay.apk",
           "fileSize": 17713,
           "enabled": true
         }
@@ -792,7 +820,7 @@
           "targets": [
             "signal"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/signal/PillsSignalOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/signal/PillsSignalOverlay.apk",
           "fileSize": 21809,
           "enabled": true
         }
@@ -820,7 +848,7 @@
           "targets": [
             "signal"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/signal/PlumpySignalOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/signal/PlumpySignalOverlay.apk",
           "fileSize": 35308,
           "enabled": true
         }
@@ -848,7 +876,7 @@
           "targets": [
             "signal"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/signal/RelSignalOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/signal/RelSignalOverlay.apk",
           "fileSize": 30001,
           "enabled": true
         }
@@ -876,7 +904,7 @@
           "targets": [
             "signal"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/signal/RomanSignalOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/signal/RomanSignalOverlay.apk",
           "fileSize": 17713,
           "enabled": true
         }
@@ -904,7 +932,7 @@
           "targets": [
             "signal"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/signal/RoundSignalOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/signal/RoundSignalOverlay.apk",
           "fileSize": 17713,
           "enabled": true
         }
@@ -932,7 +960,7 @@
           "targets": [
             "signal"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/signal/ScrollSignalOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/signal/ScrollSignalOverlay.apk",
           "fileSize": 25905,
           "enabled": true
         }
@@ -960,12 +988,40 @@
           "targets": [
             "signal"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/signal/SeaSignalOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/signal/SeaSignalOverlay.apk",
           "fileSize": 30001,
           "enabled": true
         }
       ]
     },
+{
+    "id": "sleek_signal",
+    "name": "Sleek Signal",
+    "description": "Sleek signal icons",
+    "author": "SweetUI",
+    "version": "1.0.0",
+    "versionCode": 1,
+    "minSdk": 35,
+    "previewImages": [],
+    "category": "signal_icons",
+    "tags": [
+      "signal",
+      "statusbar"
+    ],
+    "isUnified": false,
+    "overlays": [
+      {
+        "componentId": "signal",
+        "packageName": "com.android.systemui.signalSleek",
+        "targets": [
+          "signal"
+        ],
+        "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/signal/SleekSignalOverlay.apk",
+        "fileSize": 0,
+        "enabled": true
+      }
+    ]
+  },
     {
       "id": "sneaky_signal",
       "name": "Sneaky Signal",
@@ -988,7 +1044,7 @@
           "targets": [
             "signal"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/signal/SneakySignalOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/signal/SneakySignalOverlay.apk",
           "fileSize": 21809,
           "enabled": true
         }
@@ -1016,7 +1072,7 @@
           "targets": [
             "signal"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/signal/StackSignalOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/signal/StackSignalOverlay.apk",
           "fileSize": 50481,
           "enabled": true
         }
@@ -1044,7 +1100,7 @@
           "targets": [
             "signal"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/signal/StrokeSignalOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/signal/StrokeSignalOverlay.apk",
           "fileSize": 17713,
           "enabled": true
         }
@@ -1072,7 +1128,7 @@
           "targets": [
             "signal"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/signal/WannuiSignalOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/signal/WannuiSignalOverlay.apk",
           "fileSize": 25905,
           "enabled": true
         }
@@ -1100,7 +1156,7 @@
           "targets": [
             "signal"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/signal/WavySignalOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/signal/WavySignalOverlay.apk",
           "fileSize": 21809,
           "enabled": true
         }
@@ -1128,7 +1184,7 @@
           "targets": [
             "signal"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/signal/WindowsSignalOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/signal/WindowsSignalOverlay.apk",
           "fileSize": 34097,
           "enabled": true
         }
@@ -1156,7 +1212,7 @@
           "targets": [
             "signal"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/signal/WingSignalOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/signal/WingSignalOverlay.apk",
           "fileSize": 144689,
           "enabled": true
         }
@@ -1184,7 +1240,7 @@
           "targets": [
             "signal"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/signal/XperiaSignalOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/signal/XperiaSignalOverlay.apk",
           "fileSize": 17713,
           "enabled": true
         }
@@ -1212,7 +1268,7 @@
           "targets": [
             "signal"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/signal/ZigZagSignalOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/signal/ZigZagSignalOverlay.apk",
           "fileSize": 17713,
           "enabled": true
         }
@@ -1240,7 +1296,7 @@
           "targets": [
             "wifi"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/wifi/AuroraWiFiOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/wifi/AuroraWiFiOverlay.apk",
           "fileSize": 13033,
           "enabled": true
         }
@@ -1268,12 +1324,40 @@
           "targets": [
             "wifi"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/wifi/BarsWiFiOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/wifi/BarsWiFiOverlay.apk",
           "fileSize": 13033,
           "enabled": true
         }
       ]
     },
+{
+    "id": "circular_wifi",
+    "name": "Circular WiFi",
+    "description": "Circular WiFi icons",
+    "author": "Android",
+    "version": "1.0.0",
+    "versionCode": 1,
+    "minSdk": 35,
+    "previewImages": [],
+    "category": "wifi_icons",
+    "tags": [
+      "wifi",
+      "statusbar"
+    ],
+    "isUnified": false,
+    "overlays": [
+      {
+        "componentId": "wifi",
+        "packageName": "com.android.systemui.wifibar_c",
+        "targets": [
+          "wifi"
+        ],
+        "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/wifi/CircularWiFiOverlay.apk",
+        "fileSize": 0,
+        "enabled": true
+      }
+    ]
+  },
     {
       "id": "dora_wifi",
       "name": "Dora WiFi",
@@ -1296,7 +1380,7 @@
           "targets": [
             "wifi"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/wifi/DoraWiFiOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/wifi/DoraWiFiOverlay.apk",
           "fileSize": 25418,
           "enabled": true
         }
@@ -1324,7 +1408,7 @@
           "targets": [
             "wifi"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/wifi/FaintUIWiFiOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/wifi/FaintUIWiFiOverlay.apk",
           "fileSize": 17332,
           "enabled": true
         }
@@ -1352,7 +1436,7 @@
           "targets": [
             "wifi"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/wifi/ForlornWiFiOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/wifi/ForlornWiFiOverlay.apk",
           "fileSize": 17332,
           "enabled": true
         }
@@ -1380,7 +1464,7 @@
           "targets": [
             "wifi"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/wifi/GradiconWiFiOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/wifi/GradiconWiFiOverlay.apk",
           "fileSize": 45664,
           "enabled": true
         }
@@ -1408,7 +1492,7 @@
           "targets": [
             "wifi"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/wifi/InsideWiFiOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/wifi/InsideWiFiOverlay.apk",
           "fileSize": 13033,
           "enabled": true
         }
@@ -1436,7 +1520,7 @@
           "targets": [
             "wifi"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/wifi/NothingDotWiFiOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/wifi/NothingDotWiFiOverlay.apk",
           "fileSize": 13033,
           "enabled": true
         }
@@ -1464,7 +1548,7 @@
           "targets": [
             "wifi"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/wifi/PlumpyWiFiOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/wifi/PlumpyWiFiOverlay.apk",
           "fileSize": 17332,
           "enabled": true
         }
@@ -1492,7 +1576,7 @@
           "targets": [
             "wifi"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/wifi/RoundWiFiOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/wifi/RoundWiFiOverlay.apk",
           "fileSize": 13033,
           "enabled": true
         }
@@ -1520,7 +1604,7 @@
           "targets": [
             "wifi"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/wifi/SneakyWiFiOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/wifi/SneakyWiFiOverlay.apk",
           "fileSize": 13033,
           "enabled": true
         }
@@ -1548,7 +1632,7 @@
           "targets": [
             "wifi"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/wifi/StrokeWiFiOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/wifi/StrokeWiFiOverlay.apk",
           "fileSize": 13033,
           "enabled": true
         }
@@ -1576,7 +1660,7 @@
           "targets": [
             "wifi"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/wifi/WavyWiFiOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/wifi/WavyWiFiOverlay.apk",
           "fileSize": 13033,
           "enabled": true
         }
@@ -1604,7 +1688,7 @@
           "targets": [
             "wifi"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/wifi/WeedWiFiOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/wifi/WeedWiFiOverlay.apk",
           "fileSize": 25321,
           "enabled": true
         }
@@ -1632,7 +1716,7 @@
           "targets": [
             "wifi"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/wifi/XperiaWiFiOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/wifi/XperiaWiFiOverlay.apk",
           "fileSize": 17129,
           "enabled": true
         }
@@ -1660,7 +1744,7 @@
           "targets": [
             "wifi"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/wifi/ZigZagWiFiOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/wifi/ZigZagWiFiOverlay.apk",
           "fileSize": 13033,
           "enabled": true
         }
@@ -1688,7 +1772,7 @@
           "targets": [
             "android"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/icon_pack/IconPackAcherusAndroidOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/icon_pack/IconPackAcherusAndroidOverlay.apk",
           "fileSize": 44567,
           "enabled": true
         },
@@ -1698,7 +1782,7 @@
           "targets": [
             "systemui"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/icon_pack/IconPackAcherusSystemUIOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/icon_pack/IconPackAcherusSystemUIOverlay.apk",
           "fileSize": 138190,
           "enabled": true
         }
@@ -1726,7 +1810,7 @@
           "targets": [
             "android"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/icon_pack/IconPackAuroraAndroidOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/icon_pack/IconPackAuroraAndroidOverlay.apk",
           "fileSize": 135346,
           "enabled": true
         },
@@ -1736,7 +1820,7 @@
           "targets": [
             "systemui"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/icon_pack/IconPackAuroraSystemUIOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/icon_pack/IconPackAuroraSystemUIOverlay.apk",
           "fileSize": 388877,
           "enabled": true
         }
@@ -1764,7 +1848,7 @@
           "targets": [
             "android"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/icon_pack/IconPackCircularAndroidOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/icon_pack/IconPackCircularAndroidOverlay.apk",
           "fileSize": 84530,
           "enabled": true
         },
@@ -1774,7 +1858,7 @@
           "targets": [
             "systemui"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/icon_pack/IconPackCircularSystemUIOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/icon_pack/IconPackCircularSystemUIOverlay.apk",
           "fileSize": 70484,
           "enabled": true
         }
@@ -1802,7 +1886,7 @@
           "targets": [
             "android"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/icon_pack/IconPackFilledAndroidOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/icon_pack/IconPackFilledAndroidOverlay.apk",
           "fileSize": 71767,
           "enabled": true
         },
@@ -1812,7 +1896,7 @@
           "targets": [
             "systemui"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/icon_pack/IconPackFilledSystemUIOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/icon_pack/IconPackFilledSystemUIOverlay.apk",
           "fileSize": 62292,
           "enabled": true
         }
@@ -1840,7 +1924,7 @@
           "targets": [
             "android"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/icon_pack/IconPackGradiconAndroidOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/icon_pack/IconPackGradiconAndroidOverlay.apk",
           "fileSize": 406338,
           "enabled": true
         },
@@ -1850,7 +1934,7 @@
           "targets": [
             "systemui"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/icon_pack/IconPackGradiconSystemUIOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/icon_pack/IconPackGradiconSystemUIOverlay.apk",
           "fileSize": 1125207,
           "enabled": true
         }
@@ -1878,7 +1962,7 @@
           "targets": [
             "android"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/icon_pack/IconPackKaiAndroidOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/icon_pack/IconPackKaiAndroidOverlay.apk",
           "fileSize": 104973,
           "enabled": true
         },
@@ -1888,7 +1972,7 @@
           "targets": [
             "systemui"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/icon_pack/IconPackKaiSystemUIOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/icon_pack/IconPackKaiSystemUIOverlay.apk",
           "fileSize": 128030,
           "enabled": true
         }
@@ -1916,7 +2000,7 @@
           "targets": [
             "android"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/icon_pack/IconPackLornAndroidOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/icon_pack/IconPackLornAndroidOverlay.apk",
           "fileSize": 131324,
           "enabled": true
         },
@@ -1926,7 +2010,7 @@
           "targets": [
             "systemui"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/icon_pack/IconPackLornSystemUIOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/icon_pack/IconPackLornSystemUIOverlay.apk",
           "fileSize": 367388,
           "enabled": true
         }
@@ -1954,7 +2038,7 @@
           "targets": [
             "android"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/icon_pack/IconPackNostalgicAndroidOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/icon_pack/IconPackNostalgicAndroidOverlay.apk",
           "fileSize": 53926,
           "enabled": true
         },
@@ -1964,7 +2048,7 @@
           "targets": [
             "systemui"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/icon_pack/IconPackNostalgicSystemUIOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/icon_pack/IconPackNostalgicSystemUIOverlay.apk",
           "fileSize": 67113,
           "enabled": true
         }
@@ -1992,7 +2076,7 @@
           "targets": [
             "android"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/icon_pack/IconPackOOSAndroidOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/icon_pack/IconPackOOSAndroidOverlay.apk",
           "fileSize": 80483,
           "enabled": true
         },
@@ -2002,7 +2086,7 @@
           "targets": [
             "systemui"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/icon_pack/IconPackOOSSystemUIOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/icon_pack/IconPackOOSSystemUIOverlay.apk",
           "fileSize": 66214,
           "enabled": true
         }
@@ -2030,7 +2114,7 @@
           "targets": [
             "android"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/icon_pack/IconPackOutlineAndroidOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/icon_pack/IconPackOutlineAndroidOverlay.apk",
           "fileSize": 149210,
           "enabled": true
         },
@@ -2040,7 +2124,7 @@
           "targets": [
             "systemui"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/icon_pack/IconPackOutlineSystemUIOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/icon_pack/IconPackOutlineSystemUIOverlay.apk",
           "fileSize": 278421,
           "enabled": true
         }
@@ -2068,7 +2152,7 @@
           "targets": [
             "android"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/icon_pack/IconPackPlumpyAndroidOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/icon_pack/IconPackPlumpyAndroidOverlay.apk",
           "fileSize": 138914,
           "enabled": true
         },
@@ -2078,7 +2162,7 @@
           "targets": [
             "systemui"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/icon_pack/IconPackPlumpySystemUIOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/icon_pack/IconPackPlumpySystemUIOverlay.apk",
           "fileSize": 425659,
           "enabled": true
         }
@@ -2106,7 +2190,7 @@
           "targets": [
             "android"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/icon_pack/IconPackPUIAndroidOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/icon_pack/IconPackPUIAndroidOverlay.apk",
           "fileSize": 152490,
           "enabled": true
         },
@@ -2116,7 +2200,7 @@
           "targets": [
             "systemui"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/icon_pack/IconPackPUISystemUIOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/icon_pack/IconPackPUISystemUIOverlay.apk",
           "fileSize": 170152,
           "enabled": true
         }
@@ -2144,7 +2228,7 @@
           "targets": [
             "android"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/icon_pack/IconPackRoundedAndroidOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/icon_pack/IconPackRoundedAndroidOverlay.apk",
           "fileSize": 75863,
           "enabled": true
         },
@@ -2154,7 +2238,7 @@
           "targets": [
             "systemui"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/icon_pack/IconPackRoundedSystemUIOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/icon_pack/IconPackRoundedSystemUIOverlay.apk",
           "fileSize": 66388,
           "enabled": true
         }
@@ -2182,7 +2266,7 @@
           "targets": [
             "android"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/icon_pack/IconPackSamAndroidOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/icon_pack/IconPackSamAndroidOverlay.apk",
           "fileSize": 96247,
           "enabled": true
         },
@@ -2192,7 +2276,7 @@
           "targets": [
             "systemui"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/icon_pack/IconPackSamSystemUIOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/icon_pack/IconPackSamSystemUIOverlay.apk",
           "fileSize": 113942,
           "enabled": true
         }
@@ -2220,7 +2304,7 @@
           "targets": [
             "android"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/icon_pack/IconPackVictorAndroidOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/icon_pack/IconPackVictorAndroidOverlay.apk",
           "fileSize": 96449,
           "enabled": true
         },
@@ -2230,7 +2314,7 @@
           "targets": [
             "systemui"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/icon_pack/IconPackVictorSystemUIOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/icon_pack/IconPackVictorSystemUIOverlay.apk",
           "fileSize": 124242,
           "enabled": true
         }
@@ -2258,7 +2342,7 @@
           "targets": [
             "android"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/icon_pack/IconPackXperiaAndroidOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/icon_pack/IconPackXperiaAndroidOverlay.apk",
           "fileSize": 76316,
           "enabled": true
         },
@@ -2268,7 +2352,7 @@
           "targets": [
             "systemui"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/icon_pack/IconPackXperiaSystemUIOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/icon_pack/IconPackXperiaSystemUIOverlay.apk",
           "fileSize": 57943,
           "enabled": true
         }
@@ -2298,7 +2382,7 @@
           "targets": [
             "android.theme.customization.back_gesture"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/back_gesture/BackGestureDotTrailOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/back_gesture/BackGestureDotTrailOverlay.apk",
           "fileSize": 12638,
           "enabled": true
         }
@@ -2327,7 +2411,7 @@
           "targets": [
             "android.theme.customization.charging_animation"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/charging_animation/NothingChargingAnimationOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/charging_animation/NothingChargingAnimationOverlay.apk",
           "fileSize": 8542,
           "enabled": true
         }
@@ -2356,7 +2440,7 @@
           "targets": [
             "android.theme.customization.charging_animation"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/charging_animation/MotoChargingAnimationOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/charging_animation/MotoChargingAnimationOverlay.apk",
           "fileSize": 4840138,
           "enabled": true
         }
@@ -2385,7 +2469,7 @@
           "targets": [
             "android.theme.customization.battery_style"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/battery_style/BatteryStyleiOS15Overlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/battery_style/BatteryStyleiOS15Overlay.apk",
           "fileSize": 12638,
           "enabled": true
         }
@@ -2415,7 +2499,7 @@
           "targets": [
             "android.theme.customization.battery_style"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/battery_style/BatteryStyleiOS16Overlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/battery_style/BatteryStyleiOS16Overlay.apk",
           "fileSize": 12638,
           "enabled": true
         }
@@ -2445,7 +2529,7 @@
           "targets": [
             "android.theme.customization.battery_style"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/battery_style/BatteryStyleOneUI7Overlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/battery_style/BatteryStyleOneUI7Overlay.apk",
           "fileSize": 12638,
           "enabled": true
         }
@@ -2474,7 +2558,7 @@
           "targets": [
             "android.theme.customization.battery_style"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/battery_style/BatteryStyleOrigamiOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/battery_style/BatteryStyleOrigamiOverlay.apk",
           "fileSize": 12638,
           "enabled": true
         }
@@ -2503,7 +2587,7 @@
           "targets": [
             "android.theme.customization.battery_style"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/battery_style/BatteryStyleSmileyOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/battery_style/BatteryStyleSmileyOverlay.apk",
           "fileSize": 12638,
           "enabled": true
         }
@@ -2531,7 +2615,7 @@
           "targets": [
             "udfps_animation"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/udfps_animation/UdfpsThemeAurora.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/udfps_animation/UdfpsThemeAurora.apk",
           "fileSize": 50000,
           "enabled": true
         }
@@ -2559,7 +2643,7 @@
           "targets": [
             "udfps_animation"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/udfps_animation/UdfpsThemeBloom.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/udfps_animation/UdfpsThemeBloom.apk",
           "fileSize": 50000,
           "enabled": true
         }
@@ -2587,7 +2671,7 @@
           "targets": [
             "udfps_animation"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/udfps_animation/UdfpsThemeCyber.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/udfps_animation/UdfpsThemeCyber.apk",
           "fileSize": 50000,
           "enabled": true
         }
@@ -2615,7 +2699,7 @@
           "targets": [
             "udfps_animation"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/udfps_animation/UdfpsThemeElectronic.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/udfps_animation/UdfpsThemeElectronic.apk",
           "fileSize": 50000,
           "enabled": true
         }
@@ -2643,7 +2727,7 @@
           "targets": [
             "udfps_animation"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/udfps_animation/UdfpsThemeFireworks.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/udfps_animation/UdfpsThemeFireworks.apk",
           "fileSize": 50000,
           "enabled": true
         }
@@ -2671,7 +2755,7 @@
           "targets": [
             "udfps_animation"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/udfps_animation/UdfpsThemeMagic.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/udfps_animation/UdfpsThemeMagic.apk",
           "fileSize": 50000,
           "enabled": true
         }
@@ -2699,7 +2783,7 @@
           "targets": [
             "udfps_animation"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/udfps_animation/UdfpsThemePacman.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/udfps_animation/UdfpsThemePacman.apk",
           "fileSize": 50000,
           "enabled": true
         }
@@ -2727,7 +2811,7 @@
           "targets": [
             "udfps_animation"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/udfps_animation/UdfpsThemeScan.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/udfps_animation/UdfpsThemeScan.apk",
           "fileSize": 50000,
           "enabled": true
         }
@@ -2755,7 +2839,7 @@
           "targets": [
             "udfps_animation"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/udfps_animation/UdfpsThemeSimple.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/udfps_animation/UdfpsThemeSimple.apk",
           "fileSize": 50000,
           "enabled": true
         }
@@ -2783,7 +2867,7 @@
           "targets": [
             "udfps_animation"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/udfps_animation/UdfpsThemeSmoke.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/udfps_animation/UdfpsThemeSmoke.apk",
           "fileSize": 50000,
           "enabled": true
         }
@@ -2811,7 +2895,7 @@
           "targets": [
             "udfps_animation"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/udfps_animation/UdfpsThemeUdfpsMiuiAodRecognizingAnim.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/udfps_animation/UdfpsThemeUdfpsMiuiAodRecognizingAnim.apk",
           "fileSize": 50000,
           "enabled": true
         }
@@ -2839,7 +2923,7 @@
           "targets": [
             "udfps_animation"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/udfps_animation/UdfpsThemeUdfpsMiuiAuroraCasRecognizingAnim.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/udfps_animation/UdfpsThemeUdfpsMiuiAuroraCasRecognizingAnim.apk",
           "fileSize": 50000,
           "enabled": true
         }
@@ -2867,7 +2951,7 @@
           "targets": [
             "udfps_animation"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/udfps_animation/UdfpsThemeUdfpsMiuiAuroraRecognizingAnim.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/udfps_animation/UdfpsThemeUdfpsMiuiAuroraRecognizingAnim.apk",
           "fileSize": 50000,
           "enabled": true
         }
@@ -2895,7 +2979,7 @@
           "targets": [
             "udfps_animation"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/udfps_animation/UdfpsThemeUdfpsMiuiLightRecognizingAnim.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/udfps_animation/UdfpsThemeUdfpsMiuiLightRecognizingAnim.apk",
           "fileSize": 50000,
           "enabled": true
         }
@@ -2923,7 +3007,7 @@
           "targets": [
             "udfps_animation"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/udfps_animation/UdfpsThemeUdfpsMiuiNormalRecognizingAnim.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/udfps_animation/UdfpsThemeUdfpsMiuiNormalRecognizingAnim.apk",
           "fileSize": 50000,
           "enabled": true
         }
@@ -2951,7 +3035,7 @@
           "targets": [
             "udfps_animation"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/udfps_animation/UdfpsThemeUdfpsMiuiPopRecognizingAnim.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/udfps_animation/UdfpsThemeUdfpsMiuiPopRecognizingAnim.apk",
           "fileSize": 50000,
           "enabled": true
         }
@@ -2979,7 +3063,7 @@
           "targets": [
             "udfps_animation"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/udfps_animation/UdfpsThemeUdfpsMiuiPulseRecognizingAnim.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/udfps_animation/UdfpsThemeUdfpsMiuiPulseRecognizingAnim.apk",
           "fileSize": 50000,
           "enabled": true
         }
@@ -3007,7 +3091,7 @@
           "targets": [
             "udfps_animation"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/udfps_animation/UdfpsThemeUdfpsMiuiPulseRecognizingWhiteAnim.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/udfps_animation/UdfpsThemeUdfpsMiuiPulseRecognizingWhiteAnim.apk",
           "fileSize": 50000,
           "enabled": true
         }
@@ -3035,7 +3119,7 @@
           "targets": [
             "udfps_animation"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/udfps_animation/UdfpsThemeUdfpsMiuiRhythmRecognizingAnim.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/udfps_animation/UdfpsThemeUdfpsMiuiRhythmRecognizingAnim.apk",
           "fileSize": 50000,
           "enabled": true
         }
@@ -3063,7 +3147,7 @@
           "targets": [
             "udfps_animation"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/udfps_animation/UdfpsThemeUdfpsMiuiStarCasRecognizingAnim.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/udfps_animation/UdfpsThemeUdfpsMiuiStarCasRecognizingAnim.apk",
           "fileSize": 50000,
           "enabled": true
         }
@@ -3091,7 +3175,7 @@
           "targets": [
             "udfps_animation"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/udfps_animation/UdfpsThemeUdfpsOpCosmosRecognizingAnim.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/udfps_animation/UdfpsThemeUdfpsOpCosmosRecognizingAnim.apk",
           "fileSize": 50000,
           "enabled": true
         }
@@ -3119,7 +3203,7 @@
           "targets": [
             "udfps_animation"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/udfps_animation/UdfpsThemeUdfpsOpEnergyRecognizingAnim.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/udfps_animation/UdfpsThemeUdfpsOpEnergyRecognizingAnim.apk",
           "fileSize": 50000,
           "enabled": true
         }
@@ -3147,7 +3231,7 @@
           "targets": [
             "udfps_animation"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/udfps_animation/UdfpsThemeUdfpsOpMclarenRecognizingAnim.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/udfps_animation/UdfpsThemeUdfpsOpMclarenRecognizingAnim.apk",
           "fileSize": 50000,
           "enabled": true
         }
@@ -3175,7 +3259,7 @@
           "targets": [
             "udfps_animation"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/udfps_animation/UdfpsThemeUdfpsOpRippleRecognizingAnim.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/udfps_animation/UdfpsThemeUdfpsOpRippleRecognizingAnim.apk",
           "fileSize": 50000,
           "enabled": true
         }
@@ -3203,7 +3287,7 @@
           "targets": [
             "udfps_animation"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/udfps_animation/UdfpsThemeUdfpsOpScanningRecognizingAnim.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/udfps_animation/UdfpsThemeUdfpsOpScanningRecognizingAnim.apk",
           "fileSize": 50000,
           "enabled": true
         }
@@ -3231,7 +3315,7 @@
           "targets": [
             "udfps_animation"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/udfps_animation/UdfpsThemeUdfpsOpStripeRecognizingAnim.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/udfps_animation/UdfpsThemeUdfpsOpStripeRecognizingAnim.apk",
           "fileSize": 50000,
           "enabled": true
         }
@@ -3259,7 +3343,7 @@
           "targets": [
             "udfps_animation"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/udfps_animation/UdfpsThemeUdfpsOpWaveRecognizingAnim.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/udfps_animation/UdfpsThemeUdfpsOpWaveRecognizingAnim.apk",
           "fileSize": 50000,
           "enabled": true
         }
@@ -3287,7 +3371,7 @@
           "targets": [
             "udfps_animation"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/udfps_animation/UdfpsThemeUdfpsPureviewDnaRecognizingAnim.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/udfps_animation/UdfpsThemeUdfpsPureviewDnaRecognizingAnim.apk",
           "fileSize": 50000,
           "enabled": true
         }
@@ -3315,7 +3399,7 @@
           "targets": [
             "udfps_animation"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/udfps_animation/UdfpsThemeUdfpsPureviewFutureRecognizingAnim.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/udfps_animation/UdfpsThemeUdfpsPureviewFutureRecognizingAnim.apk",
           "fileSize": 50000,
           "enabled": true
         }
@@ -3343,7 +3427,7 @@
           "targets": [
             "udfps_animation"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/udfps_animation/UdfpsThemeUdfpsPureviewHaloRingRecognizingAnim.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/udfps_animation/UdfpsThemeUdfpsPureviewHaloRingRecognizingAnim.apk",
           "fileSize": 50000,
           "enabled": true
         }
@@ -3371,7 +3455,7 @@
           "targets": [
             "udfps_animation"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/udfps_animation/UdfpsThemeUdfpsPureviewMolecularRecognizingAnim.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/udfps_animation/UdfpsThemeUdfpsPureviewMolecularRecognizingAnim.apk",
           "fileSize": 50000,
           "enabled": true
         }
@@ -3399,7 +3483,7 @@
           "targets": [
             "udfps_animation"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/udfps_animation/UdfpsThemeUdfpsRogFusionRecognizingAnim.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/udfps_animation/UdfpsThemeUdfpsRogFusionRecognizingAnim.apk",
           "fileSize": 50000,
           "enabled": true
         }
@@ -3427,7 +3511,7 @@
           "targets": [
             "udfps_animation"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/udfps_animation/UdfpsThemeUdfpsRogPulsarRecognizingAnim.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/udfps_animation/UdfpsThemeUdfpsRogPulsarRecognizingAnim.apk",
           "fileSize": 50000,
           "enabled": true
         }
@@ -3455,7 +3539,7 @@
           "targets": [
             "udfps_animation"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/udfps_animation/UdfpsThemeUdfpsRogSupernovaRecognizingAnim.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/udfps_animation/UdfpsThemeUdfpsRogSupernovaRecognizingAnim.apk",
           "fileSize": 50000,
           "enabled": true
         }
@@ -3483,7 +3567,7 @@
           "targets": [
             "udfps_animation"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/udfps_animation/UdfpsThemeWarp.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/udfps_animation/UdfpsThemeWarp.apk",
           "fileSize": 50000,
           "enabled": true
         }
@@ -3511,7 +3595,7 @@
           "targets": [
             "udfps_animation"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/udfps_animation/UdfpsThemeWormHole.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/udfps_animation/UdfpsThemeWormHole.apk",
           "fileSize": 50000,
           "enabled": true
         }
@@ -3526,7 +3610,7 @@
       "versionCode": 1,
       "minSdk": 35,
       "previewImages": [
-        "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/previews/udfps_icons/GI_ALbedo.webp"
+        "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/previews/udfps_icons/GI_ALbedo.webp"
       ],
       "category": "android.theme.customization.udfps_icon",
       "tags": [
@@ -3541,7 +3625,7 @@
           "targets": [
             "udfps_icon"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/udfps_icon/UdfpsIconThemeGiAlbedo.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/udfps_icon/UdfpsIconThemeGiAlbedo.apk",
           "fileSize": 30000,
           "enabled": true
         }
@@ -3557,7 +3641,7 @@
       "versionCode": 1,
       "minSdk": 35,
       "previewImages": [
-        "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/previews/udfps_icons/GI_Amber.webp"
+        "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/previews/udfps_icons/GI_Amber.webp"
       ],
       "category": "android.theme.customization.udfps_icon",
       "tags": [
@@ -3572,7 +3656,7 @@
           "targets": [
             "udfps_icon"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/udfps_icon/UdfpsIconThemeGiAmber.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/udfps_icon/UdfpsIconThemeGiAmber.apk",
           "fileSize": 30000,
           "enabled": true
         }
@@ -3588,7 +3672,7 @@
       "versionCode": 1,
       "minSdk": 35,
       "previewImages": [
-        "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/previews/udfps_icons/GI_Ayaka.webp"
+        "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/previews/udfps_icons/GI_Ayaka.webp"
       ],
       "category": "android.theme.customization.udfps_icon",
       "tags": [
@@ -3603,7 +3687,7 @@
           "targets": [
             "udfps_icon"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/udfps_icon/UdfpsIconThemeGiAyaka.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/udfps_icon/UdfpsIconThemeGiAyaka.apk",
           "fileSize": 30000,
           "enabled": true
         }
@@ -3619,7 +3703,7 @@
       "versionCode": 1,
       "minSdk": 35,
       "previewImages": [
-        "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/previews/udfps_icons/GI_Barbara.webp"
+        "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/previews/udfps_icons/GI_Barbara.webp"
       ],
       "category": "android.theme.customization.udfps_icon",
       "tags": [
@@ -3634,7 +3718,7 @@
           "targets": [
             "udfps_icon"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/udfps_icon/UdfpsIconThemeGiBarbara.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/udfps_icon/UdfpsIconThemeGiBarbara.apk",
           "fileSize": 30000,
           "enabled": true
         }
@@ -3650,7 +3734,7 @@
       "versionCode": 1,
       "minSdk": 35,
       "previewImages": [
-        "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/previews/udfps_icons/GI_Bennett.webp"
+        "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/previews/udfps_icons/GI_Bennett.webp"
       ],
       "category": "android.theme.customization.udfps_icon",
       "tags": [
@@ -3665,7 +3749,7 @@
           "targets": [
             "udfps_icon"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/udfps_icon/UdfpsIconThemeGiBennett.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/udfps_icon/UdfpsIconThemeGiBennett.apk",
           "fileSize": 30000,
           "enabled": true
         }
@@ -3681,7 +3765,7 @@
       "versionCode": 1,
       "minSdk": 35,
       "previewImages": [
-        "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/previews/udfps_icons/GI_Collei.webp"
+        "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/previews/udfps_icons/GI_Collei.webp"
       ],
       "category": "android.theme.customization.udfps_icon",
       "tags": [
@@ -3696,7 +3780,7 @@
           "targets": [
             "udfps_icon"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/udfps_icon/UdfpsIconThemeGiCollei.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/udfps_icon/UdfpsIconThemeGiCollei.apk",
           "fileSize": 30000,
           "enabled": true
         }
@@ -3712,7 +3796,7 @@
       "versionCode": 1,
       "minSdk": 35,
       "previewImages": [
-        "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/previews/udfps_icons/GI_Cyno.webp"
+        "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/previews/udfps_icons/GI_Cyno.webp"
       ],
       "category": "android.theme.customization.udfps_icon",
       "tags": [
@@ -3727,7 +3811,7 @@
           "targets": [
             "udfps_icon"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/udfps_icon/UdfpsIconThemeGiCyno.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/udfps_icon/UdfpsIconThemeGiCyno.apk",
           "fileSize": 30000,
           "enabled": true
         }
@@ -3743,7 +3827,7 @@
       "versionCode": 1,
       "minSdk": 35,
       "previewImages": [
-        "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/previews/udfps_icons/GI_Diluc.webp"
+        "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/previews/udfps_icons/GI_Diluc.webp"
       ],
       "category": "android.theme.customization.udfps_icon",
       "tags": [
@@ -3758,7 +3842,7 @@
           "targets": [
             "udfps_icon"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/udfps_icon/UdfpsIconThemeGiDiluc.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/udfps_icon/UdfpsIconThemeGiDiluc.apk",
           "fileSize": 30000,
           "enabled": true
         }
@@ -3774,7 +3858,7 @@
       "versionCode": 1,
       "minSdk": 35,
       "previewImages": [
-        "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/previews/udfps_icons/GI_Eula.webp"
+        "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/previews/udfps_icons/GI_Eula.webp"
       ],
       "category": "android.theme.customization.udfps_icon",
       "tags": [
@@ -3789,7 +3873,7 @@
           "targets": [
             "udfps_icon"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/udfps_icon/UdfpsIconThemeGiEula.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/udfps_icon/UdfpsIconThemeGiEula.apk",
           "fileSize": 30000,
           "enabled": true
         }
@@ -3805,7 +3889,7 @@
       "versionCode": 1,
       "minSdk": 35,
       "previewImages": [
-        "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/previews/udfps_icons/GI_Fischl.webp"
+        "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/previews/udfps_icons/GI_Fischl.webp"
       ],
       "category": "android.theme.customization.udfps_icon",
       "tags": [
@@ -3820,7 +3904,7 @@
           "targets": [
             "udfps_icon"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/udfps_icon/UdfpsIconThemeGiFischl.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/udfps_icon/UdfpsIconThemeGiFischl.apk",
           "fileSize": 30000,
           "enabled": true
         }
@@ -3836,7 +3920,7 @@
       "versionCode": 1,
       "minSdk": 35,
       "previewImages": [
-        "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/previews/udfps_icons/GI_Ganyu.webp"
+        "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/previews/udfps_icons/GI_Ganyu.webp"
       ],
       "category": "android.theme.customization.udfps_icon",
       "tags": [
@@ -3851,7 +3935,7 @@
           "targets": [
             "udfps_icon"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/udfps_icon/UdfpsIconThemeGiGanyu.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/udfps_icon/UdfpsIconThemeGiGanyu.apk",
           "fileSize": 30000,
           "enabled": true
         }
@@ -3867,7 +3951,7 @@
       "versionCode": 1,
       "minSdk": 35,
       "previewImages": [
-        "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/previews/udfps_icons/GI_Jean.webp"
+        "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/previews/udfps_icons/GI_Jean.webp"
       ],
       "category": "android.theme.customization.udfps_icon",
       "tags": [
@@ -3882,7 +3966,7 @@
           "targets": [
             "udfps_icon"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/udfps_icon/UdfpsIconThemeGiJean.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/udfps_icon/UdfpsIconThemeGiJean.apk",
           "fileSize": 30000,
           "enabled": true
         }
@@ -3898,7 +3982,7 @@
       "versionCode": 1,
       "minSdk": 35,
       "previewImages": [
-        "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/previews/udfps_icons/GI_Keqing.webp"
+        "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/previews/udfps_icons/GI_Keqing.webp"
       ],
       "category": "android.theme.customization.udfps_icon",
       "tags": [
@@ -3913,7 +3997,7 @@
           "targets": [
             "udfps_icon"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/udfps_icon/UdfpsIconThemeGiKeqing.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/udfps_icon/UdfpsIconThemeGiKeqing.apk",
           "fileSize": 30000,
           "enabled": true
         }
@@ -3929,7 +4013,7 @@
       "versionCode": 1,
       "minSdk": 35,
       "previewImages": [
-        "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/previews/udfps_icons/GI_Klee.webp"
+        "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/previews/udfps_icons/GI_Klee.webp"
       ],
       "category": "android.theme.customization.udfps_icon",
       "tags": [
@@ -3944,7 +4028,7 @@
           "targets": [
             "udfps_icon"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/udfps_icon/UdfpsIconThemeGiKlee.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/udfps_icon/UdfpsIconThemeGiKlee.apk",
           "fileSize": 30000,
           "enabled": true
         }
@@ -3960,7 +4044,7 @@
       "versionCode": 1,
       "minSdk": 35,
       "previewImages": [
-        "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/previews/udfps_icons/GI_Mona.webp"
+        "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/previews/udfps_icons/GI_Mona.webp"
       ],
       "category": "android.theme.customization.udfps_icon",
       "tags": [
@@ -3975,7 +4059,7 @@
           "targets": [
             "udfps_icon"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/udfps_icon/UdfpsIconThemeGiMona.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/udfps_icon/UdfpsIconThemeGiMona.apk",
           "fileSize": 30000,
           "enabled": true
         }
@@ -3991,7 +4075,7 @@
       "versionCode": 1,
       "minSdk": 35,
       "previewImages": [
-        "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/previews/udfps_icons/GI_Noel.webp"
+        "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/previews/udfps_icons/GI_Noel.webp"
       ],
       "category": "android.theme.customization.udfps_icon",
       "tags": [
@@ -4006,7 +4090,7 @@
           "targets": [
             "udfps_icon"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/udfps_icon/UdfpsIconThemeGiNoel.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/udfps_icon/UdfpsIconThemeGiNoel.apk",
           "fileSize": 30000,
           "enabled": true
         }
@@ -4022,7 +4106,7 @@
       "versionCode": 1,
       "minSdk": 35,
       "previewImages": [
-        "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/previews/udfps_icons/GI_Sucrose.webp"
+        "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/previews/udfps_icons/GI_Sucrose.webp"
       ],
       "category": "android.theme.customization.udfps_icon",
       "tags": [
@@ -4037,7 +4121,7 @@
           "targets": [
             "udfps_icon"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/udfps_icon/UdfpsIconThemeGiSucrose.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/udfps_icon/UdfpsIconThemeGiSucrose.apk",
           "fileSize": 30000,
           "enabled": true
         }
@@ -4053,7 +4137,7 @@
       "versionCode": 1,
       "minSdk": 35,
       "previewImages": [
-        "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/previews/udfps_icons/GI_Xiao.webp"
+        "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/previews/udfps_icons/GI_Xiao.webp"
       ],
       "category": "android.theme.customization.udfps_icon",
       "tags": [
@@ -4068,7 +4152,7 @@
           "targets": [
             "udfps_icon"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/udfps_icon/UdfpsIconThemeGiXiao.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/udfps_icon/UdfpsIconThemeGiXiao.apk",
           "fileSize": 30000,
           "enabled": true
         }
@@ -4084,7 +4168,7 @@
       "versionCode": 1,
       "minSdk": 35,
       "previewImages": [
-        "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/previews/udfps_icons/GI_Yoimiya.webp"
+        "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/previews/udfps_icons/GI_Yoimiya.webp"
       ],
       "category": "android.theme.customization.udfps_icon",
       "tags": [
@@ -4099,7 +4183,7 @@
           "targets": [
             "udfps_icon"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/udfps_icon/UdfpsIconThemeGiYoimiya.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/udfps_icon/UdfpsIconThemeGiYoimiya.apk",
           "fileSize": 30000,
           "enabled": true
         }
@@ -4115,7 +4199,7 @@
       "versionCode": 1,
       "minSdk": 35,
       "previewImages": [
-        "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/previews/udfps_icons/ThousandSunny.webp"
+        "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/previews/udfps_icons/ThousandSunny.webp"
       ],
       "category": "android.theme.customization.udfps_icon",
       "tags": [
@@ -4130,7 +4214,7 @@
           "targets": [
             "udfps_icon"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/udfps_icon/UdfpsIconThemeThousandsunny.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/udfps_icon/UdfpsIconThemeThousandsunny.apk",
           "fileSize": 30000,
           "enabled": true
         }
@@ -4146,7 +4230,7 @@
       "versionCode": 1,
       "minSdk": 35,
       "previewImages": [
-        "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/previews/udfps_icons/luffy1.webp"
+        "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/previews/udfps_icons/luffy1.webp"
       ],
       "category": "android.theme.customization.udfps_icon",
       "tags": [
@@ -4161,7 +4245,7 @@
           "targets": [
             "udfps_icon"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/udfps_icon/UdfpsIconThemeLuffy1.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/udfps_icon/UdfpsIconThemeLuffy1.apk",
           "fileSize": 30000,
           "enabled": true
         }
@@ -4177,7 +4261,7 @@
       "versionCode": 1,
       "minSdk": 35,
       "previewImages": [
-        "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/previews/udfps_icons/luffy2.webp"
+        "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/previews/udfps_icons/luffy2.webp"
       ],
       "category": "android.theme.customization.udfps_icon",
       "tags": [
@@ -4192,7 +4276,7 @@
           "targets": [
             "udfps_icon"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/udfps_icon/UdfpsIconThemeLuffy2.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/udfps_icon/UdfpsIconThemeLuffy2.apk",
           "fileSize": 30000,
           "enabled": true
         }
@@ -4208,7 +4292,7 @@
       "versionCode": 1,
       "minSdk": 35,
       "previewImages": [
-        "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/previews/udfps_icons/naruto_sasuke.webp"
+        "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/previews/udfps_icons/naruto_sasuke.webp"
       ],
       "category": "android.theme.customization.udfps_icon",
       "tags": [
@@ -4223,7 +4307,7 @@
           "targets": [
             "udfps_icon"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/udfps_icon/UdfpsIconThemeNarutoSasuke.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/udfps_icon/UdfpsIconThemeNarutoSasuke.apk",
           "fileSize": 30000,
           "enabled": true
         }
@@ -4239,7 +4323,7 @@
       "versionCode": 1,
       "minSdk": 35,
       "previewImages": [
-        "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/previews/udfps_icons/naruto_sharingan.webp"
+        "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/previews/udfps_icons/naruto_sharingan.webp"
       ],
       "category": "android.theme.customization.udfps_icon",
       "tags": [
@@ -4254,7 +4338,7 @@
           "targets": [
             "udfps_icon"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/udfps_icon/UdfpsIconThemeNarutoSharingan.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/udfps_icon/UdfpsIconThemeNarutoSharingan.apk",
           "fileSize": 30000,
           "enabled": true
         }
@@ -4270,7 +4354,7 @@
       "versionCode": 1,
       "minSdk": 35,
       "previewImages": [
-        "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/previews/udfps_icons/op_pirates_1.webp"
+        "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/previews/udfps_icons/op_pirates_1.webp"
       ],
       "category": "android.theme.customization.udfps_icon",
       "tags": [
@@ -4285,7 +4369,7 @@
           "targets": [
             "udfps_icon"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/udfps_icon/UdfpsIconThemeOpPirates1.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/udfps_icon/UdfpsIconThemeOpPirates1.apk",
           "fileSize": 30000,
           "enabled": true
         }
@@ -4301,7 +4385,7 @@
       "versionCode": 1,
       "minSdk": 35,
       "previewImages": [
-        "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/previews/udfps_icons/op_pirates_10.webp"
+        "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/previews/udfps_icons/op_pirates_10.webp"
       ],
       "category": "android.theme.customization.udfps_icon",
       "tags": [
@@ -4316,7 +4400,7 @@
           "targets": [
             "udfps_icon"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/udfps_icon/UdfpsIconThemeOpPirates10.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/udfps_icon/UdfpsIconThemeOpPirates10.apk",
           "fileSize": 30000,
           "enabled": true
         }
@@ -4332,7 +4416,7 @@
       "versionCode": 1,
       "minSdk": 35,
       "previewImages": [
-        "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/previews/udfps_icons/op_pirates_11.webp"
+        "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/previews/udfps_icons/op_pirates_11.webp"
       ],
       "category": "android.theme.customization.udfps_icon",
       "tags": [
@@ -4347,7 +4431,7 @@
           "targets": [
             "udfps_icon"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/udfps_icon/UdfpsIconThemeOpPirates11.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/udfps_icon/UdfpsIconThemeOpPirates11.apk",
           "fileSize": 30000,
           "enabled": true
         }
@@ -4363,7 +4447,7 @@
       "versionCode": 1,
       "minSdk": 35,
       "previewImages": [
-        "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/previews/udfps_icons/op_pirates_12.webp"
+        "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/previews/udfps_icons/op_pirates_12.webp"
       ],
       "category": "android.theme.customization.udfps_icon",
       "tags": [
@@ -4378,7 +4462,7 @@
           "targets": [
             "udfps_icon"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/udfps_icon/UdfpsIconThemeOpPirates12.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/udfps_icon/UdfpsIconThemeOpPirates12.apk",
           "fileSize": 30000,
           "enabled": true
         }
@@ -4394,7 +4478,7 @@
       "versionCode": 1,
       "minSdk": 35,
       "previewImages": [
-        "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/previews/udfps_icons/op_pirates_13.webp"
+        "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/previews/udfps_icons/op_pirates_13.webp"
       ],
       "category": "android.theme.customization.udfps_icon",
       "tags": [
@@ -4409,7 +4493,7 @@
           "targets": [
             "udfps_icon"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/udfps_icon/UdfpsIconThemeOpPirates13.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/udfps_icon/UdfpsIconThemeOpPirates13.apk",
           "fileSize": 30000,
           "enabled": true
         }
@@ -4425,7 +4509,7 @@
       "versionCode": 1,
       "minSdk": 35,
       "previewImages": [
-        "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/previews/udfps_icons/op_pirates_14.webp"
+        "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/previews/udfps_icons/op_pirates_14.webp"
       ],
       "category": "android.theme.customization.udfps_icon",
       "tags": [
@@ -4440,7 +4524,7 @@
           "targets": [
             "udfps_icon"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/udfps_icon/UdfpsIconThemeOpPirates14.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/udfps_icon/UdfpsIconThemeOpPirates14.apk",
           "fileSize": 30000,
           "enabled": true
         }
@@ -4456,7 +4540,7 @@
       "versionCode": 1,
       "minSdk": 35,
       "previewImages": [
-        "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/previews/udfps_icons/op_pirates_15.webp"
+        "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/previews/udfps_icons/op_pirates_15.webp"
       ],
       "category": "android.theme.customization.udfps_icon",
       "tags": [
@@ -4471,7 +4555,7 @@
           "targets": [
             "udfps_icon"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/udfps_icon/UdfpsIconThemeOpPirates15.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/udfps_icon/UdfpsIconThemeOpPirates15.apk",
           "fileSize": 30000,
           "enabled": true
         }
@@ -4487,7 +4571,7 @@
       "versionCode": 1,
       "minSdk": 35,
       "previewImages": [
-        "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/previews/udfps_icons/op_pirates_16.webp"
+        "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/previews/udfps_icons/op_pirates_16.webp"
       ],
       "category": "android.theme.customization.udfps_icon",
       "tags": [
@@ -4502,7 +4586,7 @@
           "targets": [
             "udfps_icon"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/udfps_icon/UdfpsIconThemeOpPirates16.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/udfps_icon/UdfpsIconThemeOpPirates16.apk",
           "fileSize": 30000,
           "enabled": true
         }
@@ -4518,7 +4602,7 @@
       "versionCode": 1,
       "minSdk": 35,
       "previewImages": [
-        "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/previews/udfps_icons/op_pirates_2.webp"
+        "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/previews/udfps_icons/op_pirates_2.webp"
       ],
       "category": "android.theme.customization.udfps_icon",
       "tags": [
@@ -4533,7 +4617,7 @@
           "targets": [
             "udfps_icon"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/udfps_icon/UdfpsIconThemeOpPirates2.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/udfps_icon/UdfpsIconThemeOpPirates2.apk",
           "fileSize": 30000,
           "enabled": true
         }
@@ -4549,7 +4633,7 @@
       "versionCode": 1,
       "minSdk": 35,
       "previewImages": [
-        "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/previews/udfps_icons/op_pirates_3.webp"
+        "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/previews/udfps_icons/op_pirates_3.webp"
       ],
       "category": "android.theme.customization.udfps_icon",
       "tags": [
@@ -4564,7 +4648,7 @@
           "targets": [
             "udfps_icon"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/udfps_icon/UdfpsIconThemeOpPirates3.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/udfps_icon/UdfpsIconThemeOpPirates3.apk",
           "fileSize": 30000,
           "enabled": true
         }
@@ -4580,7 +4664,7 @@
       "versionCode": 1,
       "minSdk": 35,
       "previewImages": [
-        "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/previews/udfps_icons/op_pirates_4.webp"
+        "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/previews/udfps_icons/op_pirates_4.webp"
       ],
       "category": "android.theme.customization.udfps_icon",
       "tags": [
@@ -4595,7 +4679,7 @@
           "targets": [
             "udfps_icon"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/udfps_icon/UdfpsIconThemeOpPirates4.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/udfps_icon/UdfpsIconThemeOpPirates4.apk",
           "fileSize": 30000,
           "enabled": true
         }
@@ -4611,7 +4695,7 @@
       "versionCode": 1,
       "minSdk": 35,
       "previewImages": [
-        "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/previews/udfps_icons/op_pirates_5.webp"
+        "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/previews/udfps_icons/op_pirates_5.webp"
       ],
       "category": "android.theme.customization.udfps_icon",
       "tags": [
@@ -4626,7 +4710,7 @@
           "targets": [
             "udfps_icon"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/udfps_icon/UdfpsIconThemeOpPirates5.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/udfps_icon/UdfpsIconThemeOpPirates5.apk",
           "fileSize": 30000,
           "enabled": true
         }
@@ -4642,7 +4726,7 @@
       "versionCode": 1,
       "minSdk": 35,
       "previewImages": [
-        "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/previews/udfps_icons/op_pirates_6.webp"
+        "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/previews/udfps_icons/op_pirates_6.webp"
       ],
       "category": "android.theme.customization.udfps_icon",
       "tags": [
@@ -4657,7 +4741,7 @@
           "targets": [
             "udfps_icon"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/udfps_icon/UdfpsIconThemeOpPirates6.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/udfps_icon/UdfpsIconThemeOpPirates6.apk",
           "fileSize": 30000,
           "enabled": true
         }
@@ -4673,7 +4757,7 @@
       "versionCode": 1,
       "minSdk": 35,
       "previewImages": [
-        "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/previews/udfps_icons/op_pirates_7.webp"
+        "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/previews/udfps_icons/op_pirates_7.webp"
       ],
       "category": "android.theme.customization.udfps_icon",
       "tags": [
@@ -4688,7 +4772,7 @@
           "targets": [
             "udfps_icon"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/udfps_icon/UdfpsIconThemeOpPirates7.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/udfps_icon/UdfpsIconThemeOpPirates7.apk",
           "fileSize": 30000,
           "enabled": true
         }
@@ -4704,7 +4788,7 @@
       "versionCode": 1,
       "minSdk": 35,
       "previewImages": [
-        "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/previews/udfps_icons/op_pirates_8.webp"
+        "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/previews/udfps_icons/op_pirates_8.webp"
       ],
       "category": "android.theme.customization.udfps_icon",
       "tags": [
@@ -4719,7 +4803,7 @@
           "targets": [
             "udfps_icon"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/udfps_icon/UdfpsIconThemeOpPirates8.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/udfps_icon/UdfpsIconThemeOpPirates8.apk",
           "fileSize": 30000,
           "enabled": true
         }
@@ -4735,7 +4819,7 @@
       "versionCode": 1,
       "minSdk": 35,
       "previewImages": [
-        "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/previews/udfps_icons/op_pirates_9.webp"
+        "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/previews/udfps_icons/op_pirates_9.webp"
       ],
       "category": "android.theme.customization.udfps_icon",
       "tags": [
@@ -4750,7 +4834,7 @@
           "targets": [
             "udfps_icon"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/udfps_icon/UdfpsIconThemeOpPirates9.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/udfps_icon/UdfpsIconThemeOpPirates9.apk",
           "fileSize": 30000,
           "enabled": true
         }
@@ -4766,7 +4850,7 @@
       "versionCode": 1,
       "minSdk": 35,
       "previewImages": [
-        "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/previews/udfps_icons/udfps_icon_arc_reactor.webp"
+        "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/previews/udfps_icons/udfps_icon_arc_reactor.webp"
       ],
       "category": "android.theme.customization.udfps_icon",
       "tags": [
@@ -4781,7 +4865,7 @@
           "targets": [
             "udfps_icon"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/udfps_icon/UdfpsIconThemeUdfpsIconArcReactor.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/udfps_icon/UdfpsIconThemeUdfpsIconArcReactor.apk",
           "fileSize": 30000,
           "enabled": true
         }
@@ -4797,7 +4881,7 @@
       "versionCode": 1,
       "minSdk": 35,
       "previewImages": [
-        "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/previews/udfps_icons/udfps_icon_batman.webp"
+        "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/previews/udfps_icons/udfps_icon_batman.webp"
       ],
       "category": "android.theme.customization.udfps_icon",
       "tags": [
@@ -4812,7 +4896,7 @@
           "targets": [
             "udfps_icon"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/udfps_icon/UdfpsIconThemeUdfpsIconBatman.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/udfps_icon/UdfpsIconThemeUdfpsIconBatman.apk",
           "fileSize": 30000,
           "enabled": true
         }
@@ -4828,7 +4912,7 @@
       "versionCode": 1,
       "minSdk": 35,
       "previewImages": [
-        "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/previews/udfps_icons/udfps_icon_batman_flat.webp"
+        "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/previews/udfps_icons/udfps_icon_batman_flat.webp"
       ],
       "category": "android.theme.customization.udfps_icon",
       "tags": [
@@ -4843,7 +4927,7 @@
           "targets": [
             "udfps_icon"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/udfps_icon/UdfpsIconThemeUdfpsIconBatmanFlat.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/udfps_icon/UdfpsIconThemeUdfpsIconBatmanFlat.apk",
           "fileSize": 30000,
           "enabled": true
         }
@@ -4859,7 +4943,7 @@
       "versionCode": 1,
       "minSdk": 35,
       "previewImages": [
-        "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/previews/udfps_icons/udfps_icon_cpt_america_flat.webp"
+        "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/previews/udfps_icons/udfps_icon_cpt_america_flat.webp"
       ],
       "category": "android.theme.customization.udfps_icon",
       "tags": [
@@ -4874,7 +4958,7 @@
           "targets": [
             "udfps_icon"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/udfps_icon/UdfpsIconThemeUdfpsIconCptAmericaFlat.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/udfps_icon/UdfpsIconThemeUdfpsIconCptAmericaFlat.apk",
           "fileSize": 30000,
           "enabled": true
         }
@@ -4890,7 +4974,7 @@
       "versionCode": 1,
       "minSdk": 35,
       "previewImages": [
-        "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/previews/udfps_icons/udfps_icon_cpt_america_flat_gray.webp"
+        "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/previews/udfps_icons/udfps_icon_cpt_america_flat_gray.webp"
       ],
       "category": "android.theme.customization.udfps_icon",
       "tags": [
@@ -4905,7 +4989,7 @@
           "targets": [
             "udfps_icon"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/udfps_icon/UdfpsIconThemeUdfpsIconCptAmericaFlatGray.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/udfps_icon/UdfpsIconThemeUdfpsIconCptAmericaFlatGray.apk",
           "fileSize": 30000,
           "enabled": true
         }
@@ -4921,7 +5005,7 @@
       "versionCode": 1,
       "minSdk": 35,
       "previewImages": [
-        "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/previews/udfps_icons/udfps_icon_default_0.webp"
+        "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/previews/udfps_icons/udfps_icon_default_0.webp"
       ],
       "category": "android.theme.customization.udfps_icon",
       "tags": [
@@ -4936,7 +5020,7 @@
           "targets": [
             "udfps_icon"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/udfps_icon/UdfpsIconThemeUdfpsIconDefault0.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/udfps_icon/UdfpsIconThemeUdfpsIconDefault0.apk",
           "fileSize": 30000,
           "enabled": true
         }
@@ -4951,7 +5035,7 @@
       "versionCode": 1,
       "minSdk": 35,
       "previewImages": [
-        "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/previews/udfps_icons/udfps_icon_default_1.webp"
+        "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/previews/udfps_icons/udfps_icon_default_1.webp"
       ],
       "category": "android.theme.customization.udfps_icon",
       "tags": [
@@ -4966,7 +5050,7 @@
           "targets": [
             "udfps_icon"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/udfps_icon/UdfpsIconThemeUdfpsIconDefault1.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/udfps_icon/UdfpsIconThemeUdfpsIconDefault1.apk",
           "fileSize": 30000,
           "enabled": true
         }
@@ -4981,7 +5065,7 @@
       "versionCode": 1,
       "minSdk": 35,
       "previewImages": [
-        "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/previews/udfps_icons/udfps_icon_default_2.webp"
+        "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/previews/udfps_icons/udfps_icon_default_2.webp"
       ],
       "category": "android.theme.customization.udfps_icon",
       "tags": [
@@ -4996,7 +5080,7 @@
           "targets": [
             "udfps_icon"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/udfps_icon/UdfpsIconThemeUdfpsIconDefault2.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/udfps_icon/UdfpsIconThemeUdfpsIconDefault2.apk",
           "fileSize": 30000,
           "enabled": true
         }
@@ -5011,7 +5095,7 @@
       "versionCode": 1,
       "minSdk": 35,
       "previewImages": [
-        "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/previews/udfps_icons/udfps_icon_default_3.webp"
+        "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/previews/udfps_icons/udfps_icon_default_3.webp"
       ],
       "category": "android.theme.customization.udfps_icon",
       "tags": [
@@ -5026,7 +5110,7 @@
           "targets": [
             "udfps_icon"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/udfps_icon/UdfpsIconThemeUdfpsIconDefault3.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/udfps_icon/UdfpsIconThemeUdfpsIconDefault3.apk",
           "fileSize": 30000,
           "enabled": true
         }
@@ -5041,7 +5125,7 @@
       "versionCode": 1,
       "minSdk": 35,
       "previewImages": [
-        "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/previews/udfps_icons/udfps_icon_default_4.webp"
+        "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/previews/udfps_icons/udfps_icon_default_4.webp"
       ],
       "category": "android.theme.customization.udfps_icon",
       "tags": [
@@ -5056,7 +5140,7 @@
           "targets": [
             "udfps_icon"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/udfps_icon/UdfpsIconThemeUdfpsIconDefault4.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/udfps_icon/UdfpsIconThemeUdfpsIconDefault4.apk",
           "fileSize": 30000,
           "enabled": true
         }
@@ -5071,7 +5155,7 @@
       "versionCode": 1,
       "minSdk": 35,
       "previewImages": [
-        "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/previews/udfps_icons/udfps_icon_default_5.webp"
+        "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/previews/udfps_icons/udfps_icon_default_5.webp"
       ],
       "category": "android.theme.customization.udfps_icon",
       "tags": [
@@ -5086,7 +5170,7 @@
           "targets": [
             "udfps_icon"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/udfps_icon/UdfpsIconThemeUdfpsIconDefault5.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/udfps_icon/UdfpsIconThemeUdfpsIconDefault5.apk",
           "fileSize": 30000,
           "enabled": true
         }
@@ -5101,7 +5185,7 @@
       "versionCode": 1,
       "minSdk": 35,
       "previewImages": [
-        "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/previews/udfps_icons/udfps_icon_dragon_black_flat.webp"
+        "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/previews/udfps_icons/udfps_icon_dragon_black_flat.webp"
       ],
       "category": "android.theme.customization.udfps_icon",
       "tags": [
@@ -5116,7 +5200,7 @@
           "targets": [
             "udfps_icon"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/udfps_icon/UdfpsIconThemeUdfpsIconDragonBlackFlat.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/udfps_icon/UdfpsIconThemeUdfpsIconDragonBlackFlat.apk",
           "fileSize": 30000,
           "enabled": true
         }
@@ -5131,7 +5215,7 @@
       "versionCode": 1,
       "minSdk": 35,
       "previewImages": [
-        "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/previews/udfps_icons/udfps_icon_dragon_white_flat.webp"
+        "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/previews/udfps_icons/udfps_icon_dragon_white_flat.webp"
       ],
       "category": "android.theme.customization.udfps_icon",
       "tags": [
@@ -5146,7 +5230,7 @@
           "targets": [
             "udfps_icon"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/udfps_icon/UdfpsIconThemeUdfpsIconDragonWhiteFlat.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/udfps_icon/UdfpsIconThemeUdfpsIconDragonWhiteFlat.apk",
           "fileSize": 30000,
           "enabled": true
         }
@@ -5161,7 +5245,7 @@
       "versionCode": 1,
       "minSdk": 35,
       "previewImages": [
-        "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/previews/udfps_icons/udfps_icon_fire_ice_ouroboros.webp"
+        "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/previews/udfps_icons/udfps_icon_fire_ice_ouroboros.webp"
       ],
       "category": "android.theme.customization.udfps_icon",
       "tags": [
@@ -5176,7 +5260,7 @@
           "targets": [
             "udfps_icon"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/udfps_icon/UdfpsIconThemeUdfpsIconFireIceOuroboros.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/udfps_icon/UdfpsIconThemeUdfpsIconFireIceOuroboros.apk",
           "fileSize": 30000,
           "enabled": true
         }
@@ -5191,7 +5275,7 @@
       "versionCode": 1,
       "minSdk": 35,
       "previewImages": [
-        "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/previews/udfps_icons/udfps_icon_genshin_fire.webp"
+        "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/previews/udfps_icons/udfps_icon_genshin_fire.webp"
       ],
       "category": "android.theme.customization.udfps_icon",
       "tags": [
@@ -5206,7 +5290,7 @@
           "targets": [
             "udfps_icon"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/udfps_icon/UdfpsIconThemeUdfpsIconGenshinFire.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/udfps_icon/UdfpsIconThemeUdfpsIconGenshinFire.apk",
           "fileSize": 30000,
           "enabled": true
         }
@@ -5221,7 +5305,7 @@
       "versionCode": 1,
       "minSdk": 35,
       "previewImages": [
-        "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/previews/udfps_icons/udfps_icon_huawei.webp"
+        "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/previews/udfps_icons/udfps_icon_huawei.webp"
       ],
       "category": "android.theme.customization.udfps_icon",
       "tags": [
@@ -5236,7 +5320,7 @@
           "targets": [
             "udfps_icon"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/udfps_icon/UdfpsIconThemeUdfpsIconHuawei.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/udfps_icon/UdfpsIconThemeUdfpsIconHuawei.apk",
           "fileSize": 30000,
           "enabled": true
         }
@@ -5251,7 +5335,7 @@
       "versionCode": 1,
       "minSdk": 35,
       "previewImages": [
-        "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/previews/udfps_icons/udfps_icon_madness_v2.webp"
+        "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/previews/udfps_icons/udfps_icon_madness_v2.webp"
       ],
       "category": "android.theme.customization.udfps_icon",
       "tags": [
@@ -5266,7 +5350,7 @@
           "targets": [
             "udfps_icon"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/udfps_icon/UdfpsIconThemeUdfpsIconMadnessV2.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/udfps_icon/UdfpsIconThemeUdfpsIconMadnessV2.apk",
           "fileSize": 30000,
           "enabled": true
         }
@@ -5281,7 +5365,7 @@
       "versionCode": 1,
       "minSdk": 35,
       "previewImages": [
-        "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/previews/udfps_icons/udfps_icon_misc1.webp"
+        "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/previews/udfps_icons/udfps_icon_misc1.webp"
       ],
       "category": "android.theme.customization.udfps_icon",
       "tags": [
@@ -5296,7 +5380,7 @@
           "targets": [
             "udfps_icon"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/udfps_icon/UdfpsIconThemeUdfpsIconMisc1.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/udfps_icon/UdfpsIconThemeUdfpsIconMisc1.apk",
           "fileSize": 30000,
           "enabled": true
         }
@@ -5311,7 +5395,7 @@
       "versionCode": 1,
       "minSdk": 35,
       "previewImages": [
-        "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/previews/udfps_icons/udfps_icon_misc2.webp"
+        "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/previews/udfps_icons/udfps_icon_misc2.webp"
       ],
       "category": "android.theme.customization.udfps_icon",
       "tags": [
@@ -5326,7 +5410,7 @@
           "targets": [
             "udfps_icon"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/udfps_icon/UdfpsIconThemeUdfpsIconMisc2.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/udfps_icon/UdfpsIconThemeUdfpsIconMisc2.apk",
           "fileSize": 30000,
           "enabled": true
         }
@@ -5341,7 +5425,7 @@
       "versionCode": 1,
       "minSdk": 35,
       "previewImages": [
-        "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/previews/udfps_icons/udfps_icon_misc3.webp"
+        "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/previews/udfps_icons/udfps_icon_misc3.webp"
       ],
       "category": "android.theme.customization.udfps_icon",
       "tags": [
@@ -5356,7 +5440,7 @@
           "targets": [
             "udfps_icon"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/udfps_icon/UdfpsIconThemeUdfpsIconMisc3.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/udfps_icon/UdfpsIconThemeUdfpsIconMisc3.apk",
           "fileSize": 30000,
           "enabled": true
         }
@@ -5371,7 +5455,7 @@
       "versionCode": 1,
       "minSdk": 35,
       "previewImages": [
-        "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/previews/udfps_icons/udfps_icon_misc4.webp"
+        "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/previews/udfps_icons/udfps_icon_misc4.webp"
       ],
       "category": "android.theme.customization.udfps_icon",
       "tags": [
@@ -5386,7 +5470,7 @@
           "targets": [
             "udfps_icon"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/udfps_icon/UdfpsIconThemeUdfpsIconMisc4.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/udfps_icon/UdfpsIconThemeUdfpsIconMisc4.apk",
           "fileSize": 30000,
           "enabled": true
         }
@@ -5401,7 +5485,7 @@
       "versionCode": 1,
       "minSdk": 35,
       "previewImages": [
-        "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/previews/udfps_icons/udfps_icon_misc5.webp"
+        "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/previews/udfps_icons/udfps_icon_misc5.webp"
       ],
       "category": "android.theme.customization.udfps_icon",
       "tags": [
@@ -5416,7 +5500,7 @@
           "targets": [
             "udfps_icon"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/udfps_icon/UdfpsIconThemeUdfpsIconMisc5.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/udfps_icon/UdfpsIconThemeUdfpsIconMisc5.apk",
           "fileSize": 30000,
           "enabled": true
         }
@@ -5431,7 +5515,7 @@
       "versionCode": 1,
       "minSdk": 35,
       "previewImages": [
-        "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/previews/udfps_icons/udfps_icon_misc6.webp"
+        "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/previews/udfps_icons/udfps_icon_misc6.webp"
       ],
       "category": "android.theme.customization.udfps_icon",
       "tags": [
@@ -5446,7 +5530,7 @@
           "targets": [
             "udfps_icon"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/udfps_icon/UdfpsIconThemeUdfpsIconMisc6.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/udfps_icon/UdfpsIconThemeUdfpsIconMisc6.apk",
           "fileSize": 30000,
           "enabled": true
         }
@@ -5461,7 +5545,7 @@
       "versionCode": 1,
       "minSdk": 35,
       "previewImages": [
-        "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/previews/udfps_icons/udfps_icon_misc7.webp"
+        "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/previews/udfps_icons/udfps_icon_misc7.webp"
       ],
       "category": "android.theme.customization.udfps_icon",
       "tags": [
@@ -5476,7 +5560,7 @@
           "targets": [
             "udfps_icon"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/udfps_icon/UdfpsIconThemeUdfpsIconMisc7.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/udfps_icon/UdfpsIconThemeUdfpsIconMisc7.apk",
           "fileSize": 30000,
           "enabled": true
         }
@@ -5491,7 +5575,7 @@
       "versionCode": 1,
       "minSdk": 35,
       "previewImages": [
-        "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/previews/udfps_icons/udfps_icon_miui.webp"
+        "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/previews/udfps_icons/udfps_icon_miui.webp"
       ],
       "category": "android.theme.customization.udfps_icon",
       "tags": [
@@ -5506,7 +5590,7 @@
           "targets": [
             "udfps_icon"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/udfps_icon/UdfpsIconThemeUdfpsIconMiui.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/udfps_icon/UdfpsIconThemeUdfpsIconMiui.apk",
           "fileSize": 30000,
           "enabled": true
         }
@@ -5521,7 +5605,7 @@
       "versionCode": 1,
       "minSdk": 35,
       "previewImages": [
-        "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/previews/udfps_icons/udfps_icon_neon_arc.webp"
+        "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/previews/udfps_icons/udfps_icon_neon_arc.webp"
       ],
       "category": "android.theme.customization.udfps_icon",
       "tags": [
@@ -5536,7 +5620,7 @@
           "targets": [
             "udfps_icon"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/udfps_icon/UdfpsIconThemeUdfpsIconNeonArc.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/udfps_icon/UdfpsIconThemeUdfpsIconNeonArc.apk",
           "fileSize": 30000,
           "enabled": true
         }
@@ -5551,7 +5635,7 @@
       "versionCode": 1,
       "minSdk": 35,
       "previewImages": [
-        "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/previews/udfps_icons/udfps_icon_neon_arc_gray.webp"
+        "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/previews/udfps_icons/udfps_icon_neon_arc_gray.webp"
       ],
       "category": "android.theme.customization.udfps_icon",
       "tags": [
@@ -5566,7 +5650,7 @@
           "targets": [
             "udfps_icon"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/udfps_icon/UdfpsIconThemeUdfpsIconNeonArcGray.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/udfps_icon/UdfpsIconThemeUdfpsIconNeonArcGray.apk",
           "fileSize": 30000,
           "enabled": true
         }
@@ -5581,7 +5665,7 @@
       "versionCode": 1,
       "minSdk": 35,
       "previewImages": [
-        "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/previews/udfps_icons/udfps_icon_neon_triangle.webp"
+        "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/previews/udfps_icons/udfps_icon_neon_triangle.webp"
       ],
       "category": "android.theme.customization.udfps_icon",
       "tags": [
@@ -5596,7 +5680,7 @@
           "targets": [
             "udfps_icon"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/udfps_icon/UdfpsIconThemeUdfpsIconNeonTriangle.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/udfps_icon/UdfpsIconThemeUdfpsIconNeonTriangle.apk",
           "fileSize": 30000,
           "enabled": true
         }
@@ -5611,7 +5695,7 @@
       "versionCode": 1,
       "minSdk": 35,
       "previewImages": [
-        "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/previews/udfps_icons/udfps_icon_op.webp"
+        "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/previews/udfps_icons/udfps_icon_op.webp"
       ],
       "category": "android.theme.customization.udfps_icon",
       "tags": [
@@ -5626,7 +5710,7 @@
           "targets": [
             "udfps_icon"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/udfps_icon/UdfpsIconThemeUdfpsIconOp.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/udfps_icon/UdfpsIconThemeUdfpsIconOp.apk",
           "fileSize": 30000,
           "enabled": true
         }
@@ -5642,7 +5726,7 @@
       "versionCode": 1,
       "minSdk": 35,
       "previewImages": [
-        "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/previews/udfps_icons/udfps_icon_op_2077.webp"
+        "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/previews/udfps_icons/udfps_icon_op_2077.webp"
       ],
       "category": "android.theme.customization.udfps_icon",
       "tags": [
@@ -5657,7 +5741,7 @@
           "targets": [
             "udfps_icon"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/udfps_icon/UdfpsIconThemeUdfpsIconOp2077.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/udfps_icon/UdfpsIconThemeUdfpsIconOp2077.apk",
           "fileSize": 30000,
           "enabled": true
         }
@@ -5673,7 +5757,7 @@
       "versionCode": 1,
       "minSdk": 35,
       "previewImages": [
-        "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/previews/udfps_icons/udfps_icon_op_rainbow.webp"
+        "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/previews/udfps_icons/udfps_icon_op_rainbow.webp"
       ],
       "category": "android.theme.customization.udfps_icon",
       "tags": [
@@ -5688,7 +5772,7 @@
           "targets": [
             "udfps_icon"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/udfps_icon/UdfpsIconThemeUdfpsIconOpRainbow.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/udfps_icon/UdfpsIconThemeUdfpsIconOpRainbow.apk",
           "fileSize": 30000,
           "enabled": true
         }
@@ -5704,7 +5788,7 @@
       "versionCode": 1,
       "minSdk": 35,
       "previewImages": [
-        "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/previews/udfps_icons/udfps_icon_pacman.webp"
+        "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/previews/udfps_icons/udfps_icon_pacman.webp"
       ],
       "category": "android.theme.customization.udfps_icon",
       "tags": [
@@ -5719,7 +5803,7 @@
           "targets": [
             "udfps_icon"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/udfps_icon/UdfpsIconThemeUdfpsIconPacman.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/udfps_icon/UdfpsIconThemeUdfpsIconPacman.apk",
           "fileSize": 30000,
           "enabled": true
         }
@@ -5734,7 +5818,7 @@
       "versionCode": 1,
       "minSdk": 35,
       "previewImages": [
-        "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/previews/udfps_icons/udfps_icon_pokeball.webp"
+        "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/previews/udfps_icons/udfps_icon_pokeball.webp"
       ],
       "category": "android.theme.customization.udfps_icon",
       "tags": [
@@ -5749,7 +5833,7 @@
           "targets": [
             "udfps_icon"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/udfps_icon/UdfpsIconThemeUdfpsIconPokeball.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/udfps_icon/UdfpsIconThemeUdfpsIconPokeball.apk",
           "fileSize": 30000,
           "enabled": true
         }
@@ -5765,7 +5849,7 @@
       "versionCode": 1,
       "minSdk": 35,
       "previewImages": [
-        "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/previews/udfps_icons/udfps_icon_pokeball_1.webp"
+        "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/previews/udfps_icons/udfps_icon_pokeball_1.webp"
       ],
       "category": "android.theme.customization.udfps_icon",
       "tags": [
@@ -5780,7 +5864,7 @@
           "targets": [
             "udfps_icon"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/udfps_icon/UdfpsIconThemeUdfpsIconPokeball1.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/udfps_icon/UdfpsIconThemeUdfpsIconPokeball1.apk",
           "fileSize": 30000,
           "enabled": true
         }
@@ -5796,7 +5880,7 @@
       "versionCode": 1,
       "minSdk": 35,
       "previewImages": [
-        "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/previews/udfps_icons/udfps_icon_pokeball_2.webp"
+        "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/previews/udfps_icons/udfps_icon_pokeball_2.webp"
       ],
       "category": "android.theme.customization.udfps_icon",
       "tags": [
@@ -5811,7 +5895,7 @@
           "targets": [
             "udfps_icon"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/udfps_icon/UdfpsIconThemeUdfpsIconPokeball2.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/udfps_icon/UdfpsIconThemeUdfpsIconPokeball2.apk",
           "fileSize": 30000,
           "enabled": true
         }
@@ -5827,7 +5911,7 @@
       "versionCode": 1,
       "minSdk": 35,
       "previewImages": [
-        "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/previews/udfps_icons/udfps_icon_rainbow_horn.webp"
+        "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/previews/udfps_icons/udfps_icon_rainbow_horn.webp"
       ],
       "category": "android.theme.customization.udfps_icon",
       "tags": [
@@ -5842,7 +5926,7 @@
           "targets": [
             "udfps_icon"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/udfps_icon/UdfpsIconThemeUdfpsIconRainbowHorn.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/udfps_icon/UdfpsIconThemeUdfpsIconRainbowHorn.apk",
           "fileSize": 30000,
           "enabled": true
         }
@@ -5857,7 +5941,7 @@
       "versionCode": 1,
       "minSdk": 35,
       "previewImages": [
-        "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/previews/udfps_icons/udfps_icon_ricedroid.webp"
+        "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/previews/udfps_icons/udfps_icon_ricedroid.webp"
       ],
       "category": "android.theme.customization.udfps_icon",
       "tags": [
@@ -5872,7 +5956,7 @@
           "targets": [
             "udfps_icon"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/udfps_icon/UdfpsIconThemeUdfpsIconRicedroid.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/udfps_icon/UdfpsIconThemeUdfpsIconRicedroid.apk",
           "fileSize": 30000,
           "enabled": true
         }
@@ -5887,7 +5971,7 @@
       "versionCode": 1,
       "minSdk": 35,
       "previewImages": [
-        "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/previews/udfps_icons/udfps_icon_scratch_pink_blue.webp"
+        "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/previews/udfps_icons/udfps_icon_scratch_pink_blue.webp"
       ],
       "category": "android.theme.customization.udfps_icon",
       "tags": [
@@ -5902,7 +5986,7 @@
           "targets": [
             "udfps_icon"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/udfps_icon/UdfpsIconThemeUdfpsIconScratchPinkBlue.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/udfps_icon/UdfpsIconThemeUdfpsIconScratchPinkBlue.apk",
           "fileSize": 30000,
           "enabled": true
         }
@@ -5917,7 +6001,7 @@
       "versionCode": 1,
       "minSdk": 35,
       "previewImages": [
-        "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/previews/udfps_icons/udfps_icon_scratch_red_blue.webp"
+        "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/previews/udfps_icons/udfps_icon_scratch_red_blue.webp"
       ],
       "category": "android.theme.customization.udfps_icon",
       "tags": [
@@ -5932,7 +6016,7 @@
           "targets": [
             "udfps_icon"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/udfps_icon/UdfpsIconThemeUdfpsIconScratchRedBlue.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/udfps_icon/UdfpsIconThemeUdfpsIconScratchRedBlue.apk",
           "fileSize": 30000,
           "enabled": true
         }
@@ -5947,7 +6031,7 @@
       "versionCode": 1,
       "minSdk": 35,
       "previewImages": [
-        "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/previews/udfps_icons/udfps_icon_shooky.webp"
+        "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/previews/udfps_icons/udfps_icon_shooky.webp"
       ],
       "category": "android.theme.customization.udfps_icon",
       "tags": [
@@ -5962,7 +6046,7 @@
           "targets": [
             "udfps_icon"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/udfps_icon/UdfpsIconThemeUdfpsIconShooky.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/udfps_icon/UdfpsIconThemeUdfpsIconShooky.apk",
           "fileSize": 30000,
           "enabled": true
         }
@@ -5977,7 +6061,7 @@
       "versionCode": 1,
       "minSdk": 35,
       "previewImages": [
-        "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/previews/udfps_icons/udfps_icon_spiderman.webp"
+        "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/previews/udfps_icons/udfps_icon_spiderman.webp"
       ],
       "category": "android.theme.customization.udfps_icon",
       "tags": [
@@ -5992,7 +6076,7 @@
           "targets": [
             "udfps_icon"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/udfps_icon/UdfpsIconThemeUdfpsIconSpiderman.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/udfps_icon/UdfpsIconThemeUdfpsIconSpiderman.apk",
           "fileSize": 30000,
           "enabled": true
         }
@@ -6008,7 +6092,7 @@
       "versionCode": 1,
       "minSdk": 35,
       "previewImages": [
-        "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/previews/udfps_icons/udfps_icon_spiral_blue.webp"
+        "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/previews/udfps_icons/udfps_icon_spiral_blue.webp"
       ],
       "category": "android.theme.customization.udfps_icon",
       "tags": [
@@ -6023,7 +6107,7 @@
           "targets": [
             "udfps_icon"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/udfps_icon/UdfpsIconThemeUdfpsIconSpiralBlue.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/udfps_icon/UdfpsIconThemeUdfpsIconSpiralBlue.apk",
           "fileSize": 30000,
           "enabled": true
         }
@@ -6038,7 +6122,7 @@
       "versionCode": 1,
       "minSdk": 35,
       "previewImages": [
-        "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/previews/udfps_icons/udfps_icon_sun_metro.webp"
+        "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/previews/udfps_icons/udfps_icon_sun_metro.webp"
       ],
       "category": "android.theme.customization.udfps_icon",
       "tags": [
@@ -6053,7 +6137,7 @@
           "targets": [
             "udfps_icon"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/udfps_icon/UdfpsIconThemeUdfpsIconSunMetro.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/udfps_icon/UdfpsIconThemeUdfpsIconSunMetro.apk",
           "fileSize": 30000,
           "enabled": true
         }
@@ -6068,7 +6152,7 @@
       "versionCode": 1,
       "minSdk": 35,
       "previewImages": [
-        "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/previews/udfps_icons/udfps_icon_transparent.webp"
+        "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/previews/udfps_icons/udfps_icon_transparent.webp"
       ],
       "category": "android.theme.customization.udfps_icon",
       "tags": [
@@ -6083,7 +6167,7 @@
           "targets": [
             "udfps_icon"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/udfps_icon/UdfpsIconThemeUdfpsIconTransparent.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/udfps_icon/UdfpsIconThemeUdfpsIconTransparent.apk",
           "fileSize": 30000,
           "enabled": true
         }
@@ -6098,7 +6182,7 @@
       "versionCode": 1,
       "minSdk": 35,
       "previewImages": [
-        "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/previews/udfps_icons/udfps_icon_unfunnyguy.webp"
+        "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/previews/udfps_icons/udfps_icon_unfunnyguy.webp"
       ],
       "category": "android.theme.customization.udfps_icon",
       "tags": [
@@ -6113,7 +6197,7 @@
           "targets": [
             "udfps_icon"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/udfps_icon/UdfpsIconThemeUdfpsIconUnfunnyguy.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/udfps_icon/UdfpsIconThemeUdfpsIconUnfunnyguy.apk",
           "fileSize": 30000,
           "enabled": true
         }
@@ -6128,7 +6212,7 @@
       "versionCode": 1,
       "minSdk": 35,
       "previewImages": [
-        "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/previews/udfps_icons/udfps_icon_yield.webp"
+        "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/previews/udfps_icons/udfps_icon_yield.webp"
       ],
       "category": "android.theme.customization.udfps_icon",
       "tags": [
@@ -6143,7 +6227,7 @@
           "targets": [
             "udfps_icon"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/udfps_icon/UdfpsIconThemeUdfpsIconYield.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/udfps_icon/UdfpsIconThemeUdfpsIconYield.apk",
           "fileSize": 30000,
           "enabled": true
         }
@@ -6158,7 +6242,7 @@
       "versionCode": 1,
       "minSdk": 35,
       "previewImages": [
-        "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/previews/udfps_icons/udfps_misc_1.webp"
+        "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/previews/udfps_icons/udfps_misc_1.webp"
       ],
       "category": "android.theme.customization.udfps_icon",
       "tags": [
@@ -6173,7 +6257,7 @@
           "targets": [
             "udfps_icon"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/udfps_icon/UdfpsIconThemeUdfpsMisc1.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/udfps_icon/UdfpsIconThemeUdfpsMisc1.apk",
           "fileSize": 30000,
           "enabled": true
         }
@@ -6188,7 +6272,7 @@
       "versionCode": 1,
       "minSdk": 35,
       "previewImages": [
-        "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/previews/udfps_icons/udfps_misc_2.webp"
+        "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/previews/udfps_icons/udfps_misc_2.webp"
       ],
       "category": "android.theme.customization.udfps_icon",
       "tags": [
@@ -6203,7 +6287,7 @@
           "targets": [
             "udfps_icon"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/udfps_icon/UdfpsIconThemeUdfpsMisc2.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/udfps_icon/UdfpsIconThemeUdfpsMisc2.apk",
           "fileSize": 30000,
           "enabled": true
         }
@@ -6218,7 +6302,7 @@
       "versionCode": 1,
       "minSdk": 35,
       "previewImages": [
-        "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/previews/udfps_icons/udfps_misc_3.webp"
+        "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/previews/udfps_icons/udfps_misc_3.webp"
       ],
       "category": "android.theme.customization.udfps_icon",
       "tags": [
@@ -6233,7 +6317,7 @@
           "targets": [
             "udfps_icon"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/udfps_icon/UdfpsIconThemeUdfpsMisc3.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/udfps_icon/UdfpsIconThemeUdfpsMisc3.apk",
           "fileSize": 30000,
           "enabled": true
         }
@@ -6248,7 +6332,7 @@
       "versionCode": 1,
       "minSdk": 35,
       "previewImages": [
-        "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/previews/udfps_icons/udfps_misc_4.webp"
+        "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/previews/udfps_icons/udfps_misc_4.webp"
       ],
       "category": "android.theme.customization.udfps_icon",
       "tags": [
@@ -6263,7 +6347,7 @@
           "targets": [
             "udfps_icon"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/udfps_icon/UdfpsIconThemeUdfpsMisc4.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/udfps_icon/UdfpsIconThemeUdfpsMisc4.apk",
           "fileSize": 30000,
           "enabled": true
         }
@@ -6278,7 +6362,7 @@
       "versionCode": 1,
       "minSdk": 35,
       "previewImages": [
-        "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/previews/udfps_icons/udfps_misc_5.webp"
+        "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/previews/udfps_icons/udfps_misc_5.webp"
       ],
       "category": "android.theme.customization.udfps_icon",
       "tags": [
@@ -6293,7 +6377,7 @@
           "targets": [
             "udfps_icon"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/udfps_icon/UdfpsIconThemeUdfpsMisc5.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/udfps_icon/UdfpsIconThemeUdfpsMisc5.apk",
           "fileSize": 30000,
           "enabled": true
         }
@@ -6308,7 +6392,7 @@
       "versionCode": 1,
       "minSdk": 35,
       "previewImages": [
-        "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/previews/udfps_icons/udfps_misc_6.webp"
+        "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/previews/udfps_icons/udfps_misc_6.webp"
       ],
       "category": "android.theme.customization.udfps_icon",
       "tags": [
@@ -6323,7 +6407,7 @@
           "targets": [
             "udfps_icon"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/udfps_icon/UdfpsIconThemeUdfpsMisc6.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/udfps_icon/UdfpsIconThemeUdfpsMisc6.apk",
           "fileSize": 30000,
           "enabled": true
         }
@@ -6338,7 +6422,7 @@
       "versionCode": 1,
       "minSdk": 35,
       "previewImages": [
-        "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/previews/udfps_icons/udfps_misc_7.webp"
+        "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/previews/udfps_icons/udfps_misc_7.webp"
       ],
       "category": "android.theme.customization.udfps_icon",
       "tags": [
@@ -6353,7 +6437,7 @@
           "targets": [
             "udfps_icon"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/udfps_icon/UdfpsIconThemeUdfpsMisc7.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/udfps_icon/UdfpsIconThemeUdfpsMisc7.apk",
           "fileSize": 30000,
           "enabled": true
         }
@@ -6368,7 +6452,7 @@
       "versionCode": 1,
       "minSdk": 35,
       "previewImages": [
-        "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/previews/udfps_icons/udfps_misc_8.webp"
+        "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/previews/udfps_icons/udfps_misc_8.webp"
       ],
       "category": "android.theme.customization.udfps_icon",
       "tags": [
@@ -6383,7 +6467,7 @@
           "targets": [
             "udfps_icon"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/udfps_icon/UdfpsIconThemeUdfpsMisc8.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/udfps_icon/UdfpsIconThemeUdfpsMisc8.apk",
           "fileSize": 30000,
           "enabled": true
         }
@@ -6398,7 +6482,7 @@
       "versionCode": 1,
       "minSdk": 35,
       "previewImages": [
-        "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/previews/udfps_icons/udfps_misc_9.webp"
+        "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/previews/udfps_icons/udfps_misc_9.webp"
       ],
       "category": "android.theme.customization.udfps_icon",
       "tags": [
@@ -6413,7 +6497,7 @@
           "targets": [
             "udfps_icon"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/AxionAOSP/AxThemeStore_themes_repository/lineage-23.2/apks/udfps_icon/UdfpsIconThemeUdfpsMisc9.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/Sweet-Online/ThemeStore_themes_repository/16.2/apks/udfps_icon/UdfpsIconThemeUdfpsMisc9.apk",
           "fileSize": 30000,
           "enabled": true
         }
